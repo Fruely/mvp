@@ -1,0 +1,399 @@
+{
+  "title": "Freuly Gazetteer settlement catalogue reproduction method",
+  "methodVersion": 1,
+  "source": {
+    "name": "photon-dump-planet-release-261108.jsonl.zst",
+    "sourceUrl": "https://download1.graphhopper.com/public/photon-dump-planet-release-261108.jsonl.zst",
+    "bytes": 27078130564,
+    "sha256": "96c13b02383db663767fb19cf3e695e24c228db3c6b154667be2d11f592558c8",
+    "md5": "5a2dee4573860b9f21810b79e8b07f1b",
+    "databaseVersion": "1.0.0-4",
+    "dataTimestamp": "2026-11-08T00:00:23Z",
+    "dumpFormatVersion": "0.1.0"
+  },
+  "attribution": {
+    "credit": "© OpenStreetMap contributors",
+    "copyrightUrl": "https://www.openstreetmap.org/copyright",
+    "dataLicense": "ODbL-1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "distribution": "Photon planet dump published by GraphHopper"
+  },
+  "referenceTools": {
+    "decoder": "zstd followed by UTF-8 JSON Lines",
+    "textAndNumericSemantics": "Python 3.9",
+    "jsonParserVersion": "orjson 3.10.15",
+    "database": "PostgreSQL 18.4 (Homebrew)",
+    "indexExtension": "pg_trgm",
+    "databaseLocale": "C"
+  },
+  "sourceVerification": "Match the compressed file length and both digests before decompression.",
+  "additionalDataInputs": [],
+  "decode": {
+    "order": "Stream input lines and arrays in file order. Remove leading ASCII whitespace from each byte line.",
+    "metadata": "Lines starting with a JSON type member of NominatimDumpFile (with zero or one ASCII space after the colon) supply the dump metadata. They produce no rows.",
+    "countryDictionary": [
+      "Lines starting with a JSON type member of CountryInfo (with zero or one ASCII space after the colon) supply countries from the content array, in order.",
+      "Trim each country code and uppercase it. Choose the first nonempty trimmed text among name.name and name[\"name:en\"] if name is an object.",
+      "Store a label only when the code has two characters and the label is nonempty. Later entries replace earlier labels. Use the dictionary as it stands when reading each place."
+    ],
+    "prefilter": {
+      "searchAscii": "\"osm_value\"",
+      "windowBytes": 48,
+      "requiredAnyAscii": [
+        "\"city\"",
+        "\"town\"",
+        "\"village\"",
+        "\"hamlet\"",
+        "\"municipality\""
+      ],
+      "rule": "Skip unless the 48-byte window starting at the first literal occurrence contains a listed marker."
+    },
+    "records": [
+      "Skip lines that fail JSON decoding or whose top-level type differs from Place.",
+      "For a content array process its entries in order. Treat any other content value as one entry. Skip non-object entries."
+    ]
+  },
+  "textSemantics": "Trim only strings using Python str.strip; other types become empty text. Name limits count Unicode code points.",
+  "placeRows": {
+    "settlements": [
+      "city",
+      "hamlet",
+      "municipality",
+      "town",
+      "village"
+    ],
+    "osmTypes": [
+      "N",
+      "W",
+      "R"
+    ],
+    "nameLengthLimit": 300,
+    "filter": [
+      "Keep osm_key equal to place and osm_value equal to a listed settlement.",
+      "Uppercase the trimmed country_code. Require two Unicode alphabetic characters.",
+      "Uppercase the trimmed object_type. Convert object_id with Python int, skipping TypeError or ValueError. Require a listed type and an ID greater than zero.",
+      "Use the name object or an empty mapping. Choose a primary name from the first nonempty trimmed value in this order: name, name:en, then any text value in mapping order. Skip an empty result or one longer than 300 characters."
+    ],
+    "columnsInOrder": [
+      [
+        "osm_type",
+        "text"
+      ],
+      [
+        "osm_id",
+        "bigint"
+      ],
+      [
+        "nominatim_place_id",
+        "text"
+      ],
+      [
+        "wikidata",
+        "text"
+      ],
+      [
+        "settlement",
+        "text"
+      ],
+      [
+        "address_type",
+        "text"
+      ],
+      [
+        "country_code",
+        "text"
+      ],
+      [
+        "name",
+        "text"
+      ],
+      [
+        "state_name",
+        "text"
+      ],
+      [
+        "county_name",
+        "text"
+      ],
+      [
+        "country_name",
+        "text"
+      ],
+      [
+        "lon",
+        "double precision"
+      ],
+      [
+        "lat",
+        "double precision"
+      ],
+      [
+        "importance",
+        "real"
+      ]
+    ],
+    "columnValues": {
+      "osm_type": "The accepted uppercased object_type.",
+      "osm_id": "The accepted integer object_id.",
+      "nominatim_place_id": "Convert a truthy place_id to Python string and trim, or use null.",
+      "wikidata": "Trim extra.wikidata from an extra object. Keep Q followed by one or more Unicode digits, or use null.",
+      "settlement": "osm_value.",
+      "address_type": "Trim address_type, with empty text becoming null.",
+      "country_code": "The accepted uppercased country_code.",
+      "name": "The chosen primary name.",
+      "state_name": "Trim address.state when address is an object, with empty text becoming null.",
+      "county_name": "Trim address.county when address is an object, with empty text becoming null.",
+      "country_name": "The current label for country_code, falling back to the code itself.",
+      "lon": "Convert the first centroid array element with Python float, or use null if absent.",
+      "lat": "Convert the second centroid array element with Python float, or use null if absent.",
+      "importance": "Convert importance with Python float. Use null on TypeError or ValueError."
+    },
+    "centroidError": "Treat a non-array centroid as empty. A TypeError, ValueError or IndexError in either coordinate makes both coordinates null."
+  },
+  "nameRows": {
+    "allowedTagPrefixes": [
+      "alt_name",
+      "int_name",
+      "loc_name",
+      "name",
+      "official_name",
+      "old_name",
+      "short_name"
+    ],
+    "columnsInOrder": [
+      [
+        "osm_type",
+        "text"
+      ],
+      [
+        "osm_id",
+        "bigint"
+      ],
+      [
+        "tag",
+        "text"
+      ],
+      [
+        "name",
+        "text"
+      ],
+      [
+        "fold_youme",
+        "text"
+      ],
+      [
+        "fold_search",
+        "text"
+      ],
+      [
+        "script_key",
+        "text"
+      ]
+    ],
+    "rules": [
+      "For each accepted place visit the name mapping entries in their original order, then append an entry with tag name and value equal to its primary name.",
+      "Keep string tags whose substring before the first colon is listed. Keep the original full tag. Trim each value and skip empty text or text longer than 300 code points.",
+      "Calculate script_key and skip an empty key. For this one source place retain the first occurrence of each pair (tag, script_key).",
+      "Emit the accepted osm_type and osm_id, full tag, trimmed name, its fold_youme and fold_search results, and script_key. Empty folds are permitted."
+    ]
+  },
+  "normalization": {
+    "cyrillicMapping": {
+      "а": "a",
+      "б": "b",
+      "в": "v",
+      "г": "g",
+      "д": "d",
+      "е": "e",
+      "ё": "e",
+      "ж": "zh",
+      "з": "z",
+      "и": "i",
+      "й": "y",
+      "к": "k",
+      "л": "l",
+      "м": "m",
+      "н": "n",
+      "о": "o",
+      "п": "p",
+      "р": "r",
+      "с": "s",
+      "т": "t",
+      "у": "u",
+      "ф": "f",
+      "х": "h",
+      "ц": "ts",
+      "ч": "ch",
+      "ш": "sh",
+      "щ": "sch",
+      "ъ": "",
+      "ы": "y",
+      "ь": "",
+      "э": "e",
+      "ю": "u",
+      "я": "ya",
+      "і": "i",
+      "ї": "yi",
+      "є": "ye",
+      "ґ": "g"
+    },
+    "georgianMapping": {
+      "ა": "a",
+      "ბ": "b",
+      "გ": "g",
+      "დ": "d",
+      "ე": "e",
+      "ვ": "v",
+      "ზ": "z",
+      "თ": "t",
+      "ი": "i",
+      "კ": "k",
+      "ლ": "l",
+      "მ": "m",
+      "ნ": "n",
+      "ო": "o",
+      "პ": "p",
+      "ჟ": "zh",
+      "რ": "r",
+      "ს": "s",
+      "ტ": "t",
+      "უ": "u",
+      "ფ": "p",
+      "ქ": "k",
+      "ღ": "gh",
+      "ყ": "q",
+      "შ": "sh",
+      "ჩ": "ch",
+      "ც": "ts",
+      "ძ": "dz",
+      "წ": "ts",
+      "ჭ": "ch",
+      "ხ": "kh",
+      "ჯ": "j",
+      "ჰ": "h"
+    },
+    "script_key": [
+      "Normalize the entire name to Unicode NFC, lowercase it, and join its Python whitespace-separated words by one ASCII space."
+    ],
+    "fold_youme": [
+      "Iterate code points in the name, lowercase each with Python lower and replace it using cyrillicMapping if in the map. Retain the lowercased form when absent.",
+      "Normalize the joined string to Unicode NFD and replace ß by ss.",
+      "Discard code points U+0300 through U+036F inclusive. Preserve ASCII a-z and 0-9. Replace every other code point with an ASCII space.",
+      "Split on whitespace and join the resulting words by one ASCII space."
+    ],
+    "fold_search": [
+      "For each code point between U+1C90 and U+1CBF inclusive first subtract U+1C90 and add U+10D0.",
+      "Replace each resulting code point according to georgianMapping, keeping unmapped characters.",
+      "Compute fold_youme on the joined result."
+    ]
+  },
+  "load": {
+    "inputCsv": {
+      "encoding": "UTF-8",
+      "delimiter": "\t",
+      "lineTerminator": "\n",
+      "quoteCharacter": "\"",
+      "quoteMode": "Python csv QUOTE_MINIMAL",
+      "nullMarker": "\\N",
+      "nullRule": "For place rows emit the unquoted null marker for null or empty optional cells. For name rows keep empty fold strings."
+    },
+    "staging": "Load each file in its declared column order into the matching staging table with PostgreSQL COPY FORMAT csv, delimiter tab and null marker as above.",
+    "placeSelection": {
+      "filter": "Keep osm_type N, W or R, osm_id > 0, a listed settlement, country_code matching ^[A-Z]{2}$ and a nonempty name.",
+      "semantics": "PostgreSQL DISTINCT ON",
+      "distinctOn": [
+        "osm_type",
+        "osm_id"
+      ],
+      "orderBy": [
+        "osm_type ASC",
+        "osm_id ASC",
+        "importance DESC NULLS LAST"
+      ],
+      "wikiRule": "Convert an empty wikidata value to null.",
+      "derivedColumn": {
+        "name": "youme_id",
+        "type": "text",
+        "value": "osm: followed by osm_type, a colon and the decimal osm_id",
+        "position": "after osm_id"
+      }
+    },
+    "nameSelection": {
+      "filter": "Join staged name rows to selected places on osm_type and osm_id. Keep rows whose script_key is nonempty.",
+      "semantics": "PostgreSQL DISTINCT ON",
+      "distinctOn": [
+        "osm_type",
+        "osm_id",
+        "tag",
+        "script_key"
+      ],
+      "orderBy": [
+        "osm_type ASC",
+        "osm_id ASC",
+        "tag ASC",
+        "script_key ASC"
+      ]
+    },
+    "equalSortKeys": "Apply PostgreSQL DISTINCT ON with exactly the listed ordering. This method specifies no extra tie-breaker.",
+    "keys": {
+      "place": [
+        "osm_type",
+        "osm_id"
+      ],
+      "name": [
+        "osm_type",
+        "osm_id",
+        "tag",
+        "script_key"
+      ]
+    },
+    "indexes": {
+      "place": [
+        "unique btree on youme_id",
+        "btree on wikidata where wikidata is not null"
+      ],
+      "name": [
+        "btree on fold_search",
+        "btree on fold_youme",
+        "btree on script_key",
+        "gin on fold_search gin_trgm_ops",
+        "gin on script_key gin_trgm_ops"
+      ]
+    },
+    "referenceSqlOptions": {
+      "work_mem": "256MB",
+      "maintenance_work_mem": "1GB"
+    }
+  },
+  "referenceChecks": {
+    "recordedPlaceRows": 3426831,
+    "nameExamples": [
+      {
+        "input": "Düsseldorf",
+        "fold_youme": "dusseldorf",
+        "fold_search": "dusseldorf",
+        "script_key": "düsseldorf"
+      },
+      {
+        "input": "Київ",
+        "fold_youme": "kiyiv",
+        "fold_search": "kiyiv",
+        "script_key": "київ"
+      },
+      {
+        "input": "თბილისი",
+        "fold_youme": "",
+        "fold_search": "tbilisi",
+        "script_key": "თბილისი"
+      }
+    ],
+    "recordedNameRows": 6704563,
+    "recordedCountries": 217,
+    "rowMultisetFingerprint": {
+      "encoding": "PostgreSQL COPY TEXT in UTF-8 with extra_float_digits=3 using each table's columnsInOrder.",
+      "algorithm": "Remove the line terminator from each row, calculate its SHA-256 as an unsigned big-endian integer, sum modulo 2^256 and render as 64 lower-case hexadecimal digits.",
+      "place": "6d8924ae83efa2507fb70ea72dff9dec9ae5cb39881e2f0dd90a003a46282eae",
+      "name": "4f820d5f3b897ff502161c978ee5e216386a7c632ea7bd39855af158dd57acc8"
+    }
+  }
+}

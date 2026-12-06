@@ -79,6 +79,34 @@ const de: LegalDocument = {
         { type: "p", text: "Werden konkrete Rechtsverletzungen bekannt, werden entsprechende Links nach Prüfung entfernt." },
       ],
     },
+    {
+      title: "OpenStreetMap-Geodaten",
+      blocks: [
+        { type: "p", text: "Der Freuly-Ortskatalog basiert auf OpenStreetMap-Daten aus dem Photon-Datensatz vom 8. November 2026. Die Katalogdaten stehen unter der Open Database License 1.0. Der Quelldatensatz und die Reproduktionsmethode sind kostenlos zugänglich." },
+        { type: "labeledLinks", lines: [
+          {
+            label: "Datenquelle",
+            href: "https://www.openstreetmap.org/copyright",
+            value: "© OpenStreetMap contributors",
+          },
+          {
+            label: "Lizenz",
+            href: "https://opendatacommons.org/licenses/odbl/1-0/",
+            value: "Open Database License 1.0",
+          },
+          {
+            label: "Quelldatensatz",
+            href: "https://download1.graphhopper.com/public/photon-dump-planet-release-261108.jsonl.zst",
+            value: "Photon · 08.11.2026",
+          },
+          {
+            label: "Reproduktion",
+            href: "/open-data/gazetteer-reproduction-20261108.json",
+            value: "Methode und Prüfsummen (JSON)",
+          },
+        ] },
+      ],
+    },
   ],
 };
 
@@ -142,6 +170,34 @@ const ru: LegalDocument = {
         { type: "p", text: "При получении информации о конкретном нарушении законодательства соответствующие ссылки после проверки будут удалены." },
       ],
     },
+    {
+      title: "Геоданные OpenStreetMap",
+      blocks: [
+        { type: "p", text: "Справочник населённых пунктов Freuly использует данные OpenStreetMap из снимка Photon от 8 ноября 2026 года. Данные справочника доступны по лицензии Open Database License 1.0. Исходный снимок и метод воспроизведения доступны бесплатно." },
+        { type: "labeledLinks", lines: [
+          {
+            label: "Источник данных",
+            href: "https://www.openstreetmap.org/copyright",
+            value: "© OpenStreetMap contributors",
+          },
+          {
+            label: "Лицензия",
+            href: "https://opendatacommons.org/licenses/odbl/1-0/",
+            value: "Open Database License 1.0",
+          },
+          {
+            label: "Исходный снимок",
+            href: "https://download1.graphhopper.com/public/photon-dump-planet-release-261108.jsonl.zst",
+            value: "Photon · 08.11.2026",
+          },
+          {
+            label: "Воспроизведение",
+            href: "/open-data/gazetteer-reproduction-20261108.json",
+            value: "Метод и контрольные суммы (JSON)",
+          },
+        ] },
+      ],
+    },
   ],
 };
 
@@ -203,6 +259,34 @@ const ua: LegalDocument = {
       blocks: [
         { type: "p", text: "Freuly може містити посилання на зовнішні вебсайти третіх осіб. Freuly не має безпосереднього контролю над їхнім змістом та подальшими змінами." },
         { type: "p", text: "У разі отримання інформації про конкретне порушення законодавства відповідні посилання після перевірки будуть видалені." },
+      ],
+    },
+    {
+      title: "Геодані OpenStreetMap",
+      blocks: [
+        { type: "p", text: "Довідник населених пунктів Freuly використовує дані OpenStreetMap зі знімка Photon від 8 листопада 2026 року. Дані довідника доступні за ліцензією Open Database License 1.0. Вихідний знімок і метод відтворення доступні безкоштовно." },
+        { type: "labeledLinks", lines: [
+          {
+            label: "Джерело даних",
+            href: "https://www.openstreetmap.org/copyright",
+            value: "© OpenStreetMap contributors",
+          },
+          {
+            label: "Ліцензія",
+            href: "https://opendatacommons.org/licenses/odbl/1-0/",
+            value: "Open Database License 1.0",
+          },
+          {
+            label: "Вихідний знімок",
+            href: "https://download1.graphhopper.com/public/photon-dump-planet-release-261108.jsonl.zst",
+            value: "Photon · 08.11.2026",
+          },
+          {
+            label: "Відтворення",
+            href: "/open-data/gazetteer-reproduction-20261108.json",
+            value: "Метод і контрольні суми (JSON)",
+          },
+        ] },
       ],
     },
   ],
