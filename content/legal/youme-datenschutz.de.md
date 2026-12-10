@@ -1,7 +1,7 @@
 # Datenschutzerklärung YouMe
 
 Fassung für die mobilen Apps YouMe auf Android und iOS.  
-26. Oktober 2026.
+10. Dezember 2026.
 
 Maßgeblich ist ausschließlich die deutsche Fassung.
 
@@ -46,6 +46,8 @@ Der Ortsname wird zur Auflösung an https://photon.komoot.io/api/ gesendet. Die 
 
 Der Text der Anfrage oder des Angebots wird über das Vercel AI Gateway an Google Gemini 2.5 Flash-Lite gesendet, damit Ort, Preis und Gegenstand erkannt und die Eignung geprüft werden kann.
 
+Prüfung von Veröffentlichungen. Vor der Sichtbarkeit für andere Nutzer prüfen wir Texte von Anfragen und Angeboten sowie Name und Beschreibung im Profil auf unzulässige Inhalte nach unseren Nutzungsbedingungen. Wenn Sie in die KI-Textverarbeitung eingewilligt haben, wird der jeweilige Text dazu über Vercel AI Gateway an Google zur Verarbeitung mit Gemini 2.5 Flash-Lite übermittelt; gespeichert werden das Ergebnis, eine Kategorie und eine Prüfsumme des Textes. Ohne diese Einwilligung prüft ein Mensch. Nachrichten, Fotos, Sprachnachrichten und Anhänge aus Gesprächen werden nicht an KI-Dienste übermittelt. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung eines sicheren Dienstes nach den Nutzungsbedingungen) und Art. 6 Abs. 1 lit. f DSGVO (Schutz der Nutzer vor rechtswidrigen Inhalten); für die KI-Übermittlung Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO.
+
 Vor einer bezahlten Verbindung erhält die andere Person Ihre privaten Kontaktdaten nicht. Eine Mitteilung über einen neuen Treffer kann bis zu 80 Zeichen des Anfragetextes enthalten. Eine Mitteilung über ein höheres Budget nennt den Betrag, nicht den Anfragetext.
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil die Verarbeitung die von Ihnen verlangte Anfrage, das Angebot und deren Zuordnung ausführt.
@@ -65,6 +67,8 @@ Fotos und Sprachnachrichten liegen in einem nicht öffentlichen Speicher. Links 
 Der genaue Standort wird nur für diese eine Nachricht abgefragt, im Vordergrund und erst nach Ihrem Tipp auf die Standortfunktion. Eine Ortung im Hintergrund oder ein dauerhaftes Tracking findet nicht statt. Die Karten-App des Geräts öffnet sich nur, wenn Sie eine Route aufrufen.
 
 Eine Beschwerde ist ein Text zu der jeweiligen Unterhaltung und wird auf dem Server gespeichert.
+
+Blockierungen und Annahme der Nutzungsbedingungen. Wir speichern, wen Sie blockiert haben und wann, sowie Version und Zeitpunkt der Annahme der Nutzungsbedingungen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
 
 Rechtsgrundlage für Chat, Anhänge und den einmaligen Standort ist Art. 6 Abs. 1 lit. b DSGVO. Für die Speicherung der Beschwerde gilt Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist die Missbrauchsprävention, die in der Datenschutzerklärung der Website beschrieben ist. Kamera, Fotomediathek, Mikrofon und Standort setzen jeweils eine eigene Systemfreigabe voraus.
 
