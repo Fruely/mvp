@@ -44,19 +44,19 @@ Gespeichert werden der Text, Preis oder Budget, das Format (online, persönlich 
 
 Der Ortsname wird zur Auflösung an https://photon.komoot.io/api/ gesendet. Die App weist auf „© OpenStreetMap contributors · Photon“ hin. Eine laufende Karte ist nicht Bestandteil dieses Vorgangs.
 
-Der Text der Anfrage oder des Angebots wird über das Vercel AI Gateway an Google Gemini 2.5 Flash-Lite gesendet, damit Ort, Preis und Gegenstand erkannt und die Eignung geprüft werden kann.
+Wenn Sie in der App in die KI-Textverarbeitung eingewilligt haben, wird der Text der Anfrage oder des Angebots über das Vercel AI Gateway an Google Gemini 2.5 Flash-Lite gesendet, damit Ort, Preis und Gegenstand erkannt und die Eignung geprüft werden kann. Ohne diese Einwilligung wird der Text nicht an KI-Dienste gesendet, und Sie können die Angaben selbst eintragen. Die Einwilligung können Sie im Profil jederzeit mit Wirkung für die Zukunft widerrufen.
 
 Prüfung von Veröffentlichungen. Vor der Sichtbarkeit für andere Nutzer prüfen wir Texte von Anfragen und Angeboten sowie Name und Beschreibung im Profil auf unzulässige Inhalte nach unseren Nutzungsbedingungen. Wenn Sie in die KI-Textverarbeitung eingewilligt haben, wird der jeweilige Text dazu über Vercel AI Gateway an Google zur Verarbeitung mit Gemini 2.5 Flash-Lite übermittelt; gespeichert werden das Ergebnis, eine Kategorie und eine Prüfsumme des Textes. Ohne diese Einwilligung prüft ein Mensch. Nachrichten, Fotos, Sprachnachrichten und Anhänge aus Gesprächen werden nicht an KI-Dienste übermittelt. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung eines sicheren Dienstes nach den Nutzungsbedingungen) und Art. 6 Abs. 1 lit. f DSGVO (Schutz der Nutzer vor rechtswidrigen Inhalten); für die KI-Übermittlung Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO.
 
 Vor einer bezahlten Verbindung erhält die andere Person Ihre privaten Kontaktdaten nicht. Eine Mitteilung über einen neuen Treffer kann bis zu 80 Zeichen des Anfragetextes enthalten. Eine Mitteilung über ein höheres Budget nennt den Betrag, nicht den Anfragetext.
 
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil die Verarbeitung die von Ihnen verlangte Anfrage, das Angebot und deren Zuordnung ausführt.
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil die Verarbeitung die von Ihnen verlangte Anfrage, das Angebot und deren Zuordnung ausführt. Für die Übermittlung an das Vercel AI Gateway und Google ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO die Rechtsgrundlage.
 
 ## § 5 Spracheingabe
 
-Wenn Sie das Mikrofon verwenden, entsteht eine kurze Aufnahme im Format AAC/MP4. Der Server nimmt sie an, wenn sie etwa 61 Sekunden und 1,2 MB nicht überschreitet. Die Aufnahme geht an die YouMe-API und von dort über das Vercel AI Gateway an OpenAI Whisper-1 zur Transkription. Zurückgegeben wird der erkannte Text. Die App speichert diese Aufnahme nicht als Chat-Nachricht. Tippen bleibt ohne Mikrofon möglich.
+Wenn Sie das Mikrofon verwenden, entsteht eine kurze Aufnahme im Format AAC/MP4. Der Server nimmt sie an, wenn sie etwa 61 Sekunden und 1,2 MB nicht überschreitet. Die Aufnahme geht an die YouMe-API und von dort, wenn Sie in der App in die KI-Sprachtranskription eingewilligt haben, über das Vercel AI Gateway an OpenAI Whisper-1 zur Transkription. Ohne diese Einwilligung wird keine Aufnahme an KI-Dienste gesendet. Die Einwilligung können Sie im Profil jederzeit mit Wirkung für die Zukunft widerrufen. Zurückgegeben wird der erkannte Text. Die App speichert diese Aufnahme nicht als Chat-Nachricht. Tippen bleibt ohne Mikrofon möglich.
 
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Die Systemfreigabe für das Mikrofon ist die technische Zugriffserlaubnis des Geräts.
+Rechtsgrundlage für die Übermittlung an das Vercel AI Gateway und OpenAI ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Die Systemfreigabe für das Mikrofon ist die technische Zugriffserlaubnis des Geräts.
 
 ## § 6 Chat, Anhänge und Beschwerden
 
@@ -108,7 +108,7 @@ Die YouMe-API läuft bei Vercel auf dem Tarif Pro in der Region iad1 in den Vere
 
 Die Produktionsdatenbank von Supabase steht in der Region eu-central-1 in Frankfurt am Main, Deutschland. Die API in den Vereinigten Staaten verarbeitet die Daten, die sie entgegennimmt, auch wenn diese Datenbank in Frankfurt am Main steht.
 
-Der Text einer Anfrage oder eines Angebots wird über das Vercel AI Gateway an Google Gemini 2.5 Flash-Lite weitergegeben. Eine Spracheingabe wird über dasselbe Gateway an OpenAI Whisper-1 weitergegeben. Für diese Aufrufe ist kein Zielgebiet im Europäischen Wirtschaftsraum festgelegt. Diese Erklärung besagt nicht, dass Google oder OpenAI die Daten nur dort verarbeiten.
+Nur mit Ihrer Einwilligung wird der Text einer Anfrage oder eines Angebots über das Vercel AI Gateway an Google Gemini 2.5 Flash-Lite weitergegeben. Nur mit Ihrer Einwilligung wird eine Spracheingabe über dasselbe Gateway an OpenAI Whisper-1 weitergegeben. Für diese Aufrufe ist kein Zielgebiet im Europäischen Wirtschaftsraum festgelegt. Diese Erklärung besagt nicht, dass Google oder OpenAI die Daten nur dort verarbeiten.
 
 Der Ortsname wird von der API in den Vereinigten Staaten an https://photon.komoot.io/api/ gesendet.
 
