@@ -1,7 +1,7 @@
 # Datenschutzerklärung YouMe
 
 Fassung für die mobilen Apps YouMe auf Android und iOS.  
-10. Dezember 2026.
+12. Dezember 2026.
 
 Maßgeblich ist ausschließlich die deutsche Fassung.
 
@@ -18,7 +18,7 @@ Telefon: +49 160 92686432
 
 ## § 2 Gegenstand
 
-YouMe verbindet eine Anfrage mit einem Angebot. Ein Chat entsteht erst nach einer bestätigten Verbindung. Auf iOS wird der Zugang über Apple StoreKit bezahlt. Die Android-App startet keinen Kauf über Google Play.
+YouMe verbindet eine Anfrage mit einem Angebot. Ein Chat entsteht erst nach einer bestätigten Verbindung. Auf iOS wird der Zugang über Apple StoreKit bezahlt. Auf Android unterstützt die App den Zugang über Google Play Billing. Der kommerzielle Kauf über Google Play ist derzeit ausgeschaltet.
 
 Es gibt keinen öffentlichen Katalog von Profilen. E-Mail-Adresse und Telefonnummer werden der anderen Person nicht angezeigt. Name, Kurzvorstellung und Foto sind für die andere Person erst in einem Chat sichtbar, zu dem sie Zugang hat.
 
@@ -34,7 +34,7 @@ Name und Foto sind für eine Anfrage nicht vorausgesetzt. Vor einem Angebot wird
 
 Die Verarbeitung dient der Einrichtung und Führung des Kontos sowie der von Ihnen verlangten Nutzung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Das Speichern der Sitzung und der Entwürfe auf dem Gerät ist für diese Funktion technisch erforderlich, § 25 Abs. 2 TDDDG.
 
-Abmelden beendet die Sitzung auf dem Gerät. Die App bietet keine Löschung des Kontos. Eine anonyme Sitzung bleibt bestehen, wenn die angegebene E-Mail-Adresse bereits zu einem anderen Konto gehört.
+Abmelden beendet die Sitzung auf dem Gerät. Ein dauerhaftes Konto kann in der App gelöscht werden. Dieselbe Löschung steht unter https://youme-api.vercel.app/api/account/delete zur Verfügung: die Seite sendet einen Einmalcode an die bestätigte E-Mail-Adresse und löscht das Konto erst nach ausdrücklicher Bestätigung. Entfernt werden Name, Foto, Kurzvorstellung, Anfragen, Angebote und die eigenen Nachrichten. Bezahlte Verbindungsnachweise bleiben ohne Namen. Eine anonyme Sitzung bleibt bestehen, wenn die angegebene E-Mail-Adresse bereits zu einem anderen Konto gehört.
 
 ## § 4 Anfrage, Angebot und Zuordnung
 
@@ -72,7 +72,7 @@ Blockierungen und Annahme der Nutzungsbedingungen. Wir speichern, wen Sie blocki
 
 Rechtsgrundlage für Chat, Anhänge und den einmaligen Standort ist Art. 6 Abs. 1 lit. b DSGVO. Für die Speicherung der Beschwerde gilt Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist die Missbrauchsprävention, die in der Datenschutzerklärung der Website beschrieben ist. Kamera, Fotomediathek, Mikrofon und Standort setzen jeweils eine eigene Systemfreigabe voraus.
 
-Nachrichten und bereits gespeicherte Anhänge können in der App nicht gelöscht werden.
+Eine einzelne Nachricht oder ein einzelner Anhang kann in der App nicht gelöscht werden. Mit der Löschung des Kontos werden die von diesem Konto gesendeten Nachrichten durch den Hinweis [removed] ersetzt und die zugehörigen Anhänge entfernt.
 
 ## § 7 Mitteilungen
 
@@ -92,7 +92,7 @@ Auf iOS läuft der Kauf in Apple StoreKit. Die App sendet die von Apple signiert
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Eine eigene Aufbewahrungsfrist für diese Angaben legt diese Erklärung nicht fest.
 
-Die Android-App führt keinen Kauf über Google Play aus. Die App übermittelt keine Zahlungsdaten an Stripe.
+Auf Android unterstützt die App Käufe über Google Play Billing. Ist der Kauf eingeschaltet, sendet die App das Kauf-Token von Google Play an den Server. Der Server prüft es. Verbindung und Chat werden erst danach freigegeben. Gespeichert werden die Produktkennung com.freuly.youme.request_access.v1 bis v5, die Kaufkennung, die Umgebung und der bezahlte Zugang zu der jeweiligen Verbindung. Kartennummern liegen bei Google. YouMe erhält sie nicht. Der kommerzielle Kauf ist derzeit ausgeschaltet. Die App übermittelt keine Zahlungsdaten an Stripe.
 
 ## § 9 Technische Fehler
 
@@ -124,6 +124,7 @@ Empfänger der in dieser Erklärung genannten Daten sind:
 - Photon unter https://photon.komoot.io/api/ für den Ortsnamen;
 - Expo für den Versand der Mitteilungen;
 - Apple für den Kauf auf iOS und für die Zustellung von Mitteilungen auf iOS;
+- Google Play für den Kauf auf Android;
 - Google über Firebase Cloud Messaging für die Zustellung von Mitteilungen auf Android, soweit diese Zustellung genutzt wird;
 - die andere Person einer bestehenden Verbindung für Name, Kurzvorstellung, Foto, Nachrichten und Anhänge dieses Chats.
 
@@ -133,7 +134,7 @@ Eine automatische Löschfrist für Konten, Anfragen, Angebote, Nachrichten oder 
 
 Soweit keine speziellere Dauer feststeht, bleiben personenbezogene Daten gespeichert, solange dies für den jeweiligen Zweck erforderlich ist. Maßgeblich sind die Dauer des Vertragsverhältnisses, die Bearbeitung laufender Anfragen und Verbindungen, gesetzliche Aufbewahrungspflichten, die Abwehr oder Durchsetzung von Ansprüchen sowie die Sicherheit des Dienstes.
 
-Ein Angebot kann von der Person gelöscht werden, der es gehört. Eine Anfrage kann sie ändern. Nachrichten und veröffentlichte Anhänge kann sie in der App nicht löschen. Eine Löschung des Kontos ist in der App nicht möglich. Eine Anfrage auf Löschung kann an die in § 1 genannte E-Mail-Adresse gerichtet werden. Diese Erklärung legt keine Bearbeitungsfrist fest und beschreibt keinen bereits eingerichteten Löschweg.
+Ein Angebot kann von der Person gelöscht werden, der es gehört. Eine Anfrage kann sie ändern. Eine einzelne Nachricht oder ein einzelner Anhang kann in der App nicht gelöscht werden. Das Konto kann in der App und über https://youme-api.vercel.app/api/account/delete gelöscht werden. Dabei werden Name, Foto, Kurzvorstellung, Anfragen, Angebote und die eigenen Nachrichten entfernt. Bezahlte Verbindungsnachweise bleiben ohne Namen. Die Löschung erfolgt mit der Bestätigung.
 
 ## § 13 Rechte
 
@@ -147,7 +148,7 @@ Anfragen zu diesen Rechten richten Sie an die in § 1 genannte E-Mail-Adresse.
 
 ## § 14 Erforderliche Angaben
 
-Ohne die anonyme Sitzung wird ein Entwurf nicht auf dem Server gespeichert. Ohne bestätigte E-Mail-Adresse gibt es kein dauerhaftes Konto und keinen bezahlten Chat. Ohne Beschreibung entstehen keine Anfrage und kein Angebot. Ein Ort wird nur verlangt, wenn persönlich oder gemischt gesucht oder angeboten wird. Mikrofon, Kamera, Fotos, genauer Standort und Mitteilungen sind jeweils an eine Systemfreigabe gebunden. Ohne den Apple-Kauf öffnet sich auf iOS der bezahlte Chat nicht. Die Android-App kann diesen Kauf nicht ausführen.
+Ohne die anonyme Sitzung wird ein Entwurf nicht auf dem Server gespeichert. Ohne bestätigte E-Mail-Adresse gibt es kein dauerhaftes Konto und keinen bezahlten Chat. Ohne Beschreibung entstehen keine Anfrage und kein Angebot. Ein Ort wird nur verlangt, wenn persönlich oder gemischt gesucht oder angeboten wird. Mikrofon, Kamera, Fotos, genauer Standort und Mitteilungen sind jeweils an eine Systemfreigabe gebunden. Ohne den Kauf im jeweiligen Store öffnet sich der bezahlte Chat nicht. Auf iOS ist das Apple StoreKit, auf Android Google Play Billing. Der kommerzielle Kauf über Google Play ist derzeit ausgeschaltet.
 
 ## § 15 Änderungen
 
