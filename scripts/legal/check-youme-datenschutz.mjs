@@ -45,7 +45,7 @@ assert.deepEqual(
   ]
 );
 assert.equal(blocks.filter((block) => block.type === "ul").length, 1);
-assert.equal(blocks.find((block) => block.type === "ul").items.length, 10);
+assert.equal(blocks.find((block) => block.type === "ul").items.length, 11);
 const hardBreaks = blocks
   .filter((block) => block.type === "p")
   .flatMap((block) => block.lines)
