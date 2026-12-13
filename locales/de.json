@@ -1855,5 +1855,127 @@
   "dashboard.gallery.hiddenByPlan": "Im aktuellen Tarif werden öffentlich die ersten {{visible}} Bilder gezeigt. Gespeichert: {{stored}} — löschen Sie überschüssige Bilder oder wählen Sie Freuly Growth.",
   "dashboard.gallery.upgradeToGrowth": "Freuly Growth für bis zu 15 Bilder",
   "dashboard.billingPage.planPicker.professionalHint": "Eigenständiges Profil, bis zu 5 Galeriebilder.",
-  "dashboard.billingPage.planPicker.growthHint": "Professionelle Aufbereitung und bis zu 15 Galeriebilder."
+  "dashboard.billingPage.planPicker.growthHint": "Professionelle Aufbereitung und bis zu 15 Galeriebilder.",
+  "mobileApp": {
+    "meta": {
+      "title": "Freuly App — Hilfe finden oder anbieten",
+      "description": "Freuly verbindet Menschen, die Hilfe brauchen, mit Menschen, die helfen können. In einer App können Sie Auftraggeber und Fachkraft sein."
+    },
+    "promo": {
+      "badge": "Neu",
+      "title": "Freuly öffnet ein neues Kapitel.",
+      "lead": "Vom Spezialistenkatalog zu einem intelligenten Ökosystem der Möglichkeiten.",
+      "body": "Unser Team hat eine mobile App entwickelt, die den Bedarf der einen mit den Möglichkeiten der anderen verbindet.",
+      "network": "Je mehr wir sind, desto mehr Möglichkeiten hat jeder.",
+      "appStore": "App Store",
+      "how": "So funktioniert Freuly",
+      "qrAlt": "Freuly im App Store laden",
+      "qrCaption": "Im App Store öffnen",
+      "play": "Google Play — bald"
+    },
+    "diagram": {
+      "label": "Freuly-KI vergleicht nach dem Sinn",
+      "ask": "Anfrage",
+      "askExample": "Ich muss Möbel transportieren",
+      "offer": "Angebot",
+      "offerExample": "Ich biete Transportdienste an"
+    },
+    "hero": {
+      "kicker": "Mobile App",
+      "title1": "Finden Sie Hilfe.",
+      "title2": "Bieten Sie Ihre an.",
+      "lead": "Freuly verbindet Menschen, die Hilfe brauchen, mit Menschen, die helfen können. In einer App können Sie Auftraggeber und Fachkraft sein.",
+      "how": "So funktioniert es ↓"
+    },
+    "roles": {
+      "kicker": "01  /  Zwei Rollen",
+      "title": "Ein Mensch — zwei Rollen",
+      "body": "Heute suchen Sie Hilfe, morgen bieten Sie Ihre an. Die Rolle hängt von der Aufgabe ab, nicht vom Profil.",
+      "you": "Sie · ein Profil",
+      "customer": "Auftraggeber",
+      "need": "Ich brauche Hilfe.",
+      "specialist": "Fachkraft",
+      "can": "Ich kann helfen.",
+      "note": "Beide Rollen sind in einer App verfügbar."
+    },
+    "match": {
+      "kicker": "02  /  Abgleich",
+      "title": "Von der Anfrage zur Übereinstimmung",
+      "body": "Die Freuly-KI gleicht Anfragen und Angebote nach dem Sinn ab, auch wenn Auftraggeber und Fachkraft unterschiedliche Worte verwenden.",
+      "askNote": "Der Auftraggeber beschreibt die Aufgabe.",
+      "ai": "Freuly-KI",
+      "aiTitle": "Übereinstimmung nach dem Sinn",
+      "aiNote": "Die KI erkennt, dass ein Transportangebot zum Möbeltransport passt.",
+      "offerNote": "Die Fachkraft beschreibt, wobei sie helfen kann."
+    },
+    "start": {
+      "kicker": "03  /  Erste Schritte",
+      "title": "Womit beginnen",
+      "body": "Wählen Sie die Rolle für die aktuelle Aufgabe. Wenn sich die Lage ändert, können Sie die andere nutzen.",
+      "customer": {
+        "title": "Für Auftraggeber",
+        "sub": "Hilfe finden",
+        "s1title": "Anfrage erstellen",
+        "s1body": "Beschreiben Sie kurz, welche Hilfe Sie brauchen.",
+        "s2title": "Übereinstimmungen ansehen",
+        "s2body": "Sehen Sie sich Angebote an, die zu Ihrer Anfrage passen.",
+        "s3title": "Aufgabe besprechen",
+        "s3body": "Schreiben Sie der Fachkraft direkt und klären Sie die Details."
+      },
+      "specialist": {
+        "title": "Für Fachkräfte",
+        "sub": "Hilfe anbieten",
+        "s1title": "Angebot erstellen",
+        "s1body": "Beschreiben Sie, bei welchen Aufgaben Sie helfen.",
+        "s2title": "Passende Anfragen ansehen",
+        "s2body": "Wählen Sie die Aufgabe, die Sie übernehmen können.",
+        "s3title": "Zugang zur Verbindung öffnen",
+        "s3body": "Zahlen Sie den Zugang zur gewählten Verbindung.",
+        "s4title": "Auftraggeber kontaktieren",
+        "s4body": "Besprechen Sie Details und Bedingungen direkt."
+      }
+    },
+    "terms": {
+      "kicker": "04  /  Bedingungen",
+      "title": "Was kostenlos ist und wofür die Fachkraft zahlt",
+      "body": "Anfragen und Angebote zu erstellen ist kostenlos. Der kostenpflichtige Schritt ist nur der Zugang der Fachkraft zur gewählten Verbindung.",
+      "freeTitle": "Kostenlose Veröffentlichung",
+      "freeBody": "Der Auftraggeber erstellt eine Anfrage, die Fachkraft ein Angebot. Für die Veröffentlichung fällt nichts an.",
+      "lockTitle": "Zugang zur Verbindung",
+      "lockBody": "Die Fachkraft zahlt den Zugang, wenn sie sich zu einer gewählten Anfrage melden will. Das ist nicht die Bezahlung der Leistung selbst.",
+      "chatTitle": "Direkter Kontakt",
+      "chatBody": "Nach dem Öffnen der Verbindung können Auftraggeber und Fachkraft direkt schreiben, Details klären und Bedingungen vereinbaren."
+    },
+    "network": {
+      "kicker": "05  /  Netzwerkeffekt",
+      "title": "Mehr Menschen — mehr Möglichkeiten",
+      "body": "Jede neue Person bringt eigene Aufgaben und Fähigkeiten mit. Je mehr Menschen bei Freuly sind, desto mehr mögliche Übereinstimmungen hat jeder.",
+      "lessKicker": "01 / Weniger",
+      "lessTitle": "Weniger Teilnehmer",
+      "lessNote": "Weniger mögliche Übereinstimmungen",
+      "moreKicker": "02 / Mehr",
+      "moreTitle": "Mehr Teilnehmer",
+      "moreNote": "Mehr mögliche Übereinstimmungen",
+      "caption": "Punkte sind Teilnehmer, Linien mögliche Übereinstimmungen. Die Darstellung ist vereinfacht."
+    },
+    "closing": {
+      "kicker": "Freuly App",
+      "title": "Welche Rolle brauchen Sie heute?",
+      "body": "Beginnen Sie mit einer Anfrage oder einem Angebot — beides können Sie kostenlos erstellen."
+    },
+    "home": {
+      "badge": "Neu · Mobile App",
+      "title": "Freuly — jetzt noch mehr Möglichkeiten.",
+      "lead": "Nicht nur ein Spezialistenkatalog, sondern ein intelligentes Netzwerk der Möglichkeiten.",
+      "body": "Suchen Sie Spezialisten in unserem Katalog oder nutzen Sie die neue Freuly-App. Beschreiben Sie, was Sie brauchen oder anbieten können — die künstliche Intelligenz hilft, passende Menschen zu finden.",
+      "network": "Je mehr wir sind, desto mehr Möglichkeiten hat jeder.",
+      "catalog": "Zum Spezialistenkatalog ↓",
+      "appStore": "App Store",
+      "how": "So funktioniert Freuly",
+      "qrAlt": "Freuly im App Store laden",
+      "qrCaption": "Im App Store öffnen",
+      "qrScan": "Zum Laden scannen",
+      "play": "Google Play — bald"
+    }
+  }
 }

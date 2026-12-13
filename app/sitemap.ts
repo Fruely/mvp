@@ -35,6 +35,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
 
     entries.push({
+      url: `${SITE_DOMAIN}/${lang}/app`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    });
+
+    entries.push({
       url: `${SITE_DOMAIN}/${lang}/become-specialist`,
       changeFrequency: "weekly",
       priority: 0.7,

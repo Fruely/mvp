@@ -194,7 +194,7 @@ export default function HomeClient({
               </div>
             }
           >
-            <div id="home-service-search">
+            <div id="home-service-search" className="scroll-mt-[168px] md:scroll-mt-24">
               <p className="mb-3 text-center text-sm font-medium text-freuly-text-secondary">
                 {t(dict, "home.variantC.hero.searchAlternative")}
               </p>
