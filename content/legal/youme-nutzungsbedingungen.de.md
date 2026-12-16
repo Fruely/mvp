@@ -1,17 +1,17 @@
-# Nutzungsbedingungen der App YouMe
+# Nutzungsbedingungen der Freuly App
 
 Fassung: 1.0 · Stand: 10. Dezember 2026  
 Verbindlich ist die deutsche Fassung. Übersetzungen dienen dem Verständnis.
 
 ## § 1 Anbieter und Geltungsbereich
 
-(1) Die App „YouMe“ wird betrieben von Natalia Sheshenia, Gewerbe Sheshenia-Freuly, Hofolper Straße 46, 57399 Kirchhundem, Deutschland (im Folgenden „wir“). Kontakt: freuly.de@gmail.com, +49 160 92686432.
+(1) Die „Freuly App“ wird betrieben von Natalia Sheshenia, Gewerbe Sheshenia-Freuly, Hofolper Straße 46, 57399 Kirchhundem, Deutschland (im Folgenden „wir“). Kontakt: freuly.de@gmail.com, +49 160 92686432.
 
-(2) Diese Bedingungen gelten für die Nutzung der App YouMe und der dazugehörigen Dienste.
+(2) Diese Bedingungen gelten für die Nutzung der Freuly App und der dazugehörigen Dienste.
 
 ## § 2 Leistung
 
-(1) YouMe hilft Menschen, für eine konkrete rechtmäßige Dienstleistung eine passende Person zu finden und miteinander in Kontakt zu treten. Dazu werden Anfragen und Angebote automatisch zusammengeführt.
+(1) Die Freuly App hilft Menschen, für eine konkrete rechtmäßige Dienstleistung eine passende Person zu finden und miteinander in Kontakt zu treten. Dazu werden Anfragen und Angebote automatisch zusammengeführt.
 
 (2) Für das Herstellen einer Verbindung kann eine Verbindungsgebühr nach den in der App angezeigten Preisen anfallen. Die Zahlung erfolgt über den App Store bzw. Google Play.
 
@@ -67,7 +67,7 @@ Verbindlich ist die deutsche Fassung. Übersetzungen dienen dem Verständnis.
 
 ## § 8 Sicherheit bei Treffen
 
-Bei persönlichen Treffen mit anderen Nutzern beachten Sie angemessene Vorsichtsmaßnahmen. Wählen Sie bei Bedarf öffentliche Orte und beurteilen Sie die Sicherheit angebotener Leistungen und Vereinbarungen selbst. YouMe ist kein Notrufdienst.
+Bei persönlichen Treffen mit anderen Nutzern beachten Sie angemessene Vorsichtsmaßnahmen. Wählen Sie bei Bedarf öffentliche Orte und beurteilen Sie die Sicherheit angebotener Leistungen und Vereinbarungen selbst. Die Freuly App ist kein Notrufdienst.
 
 ## § 9 Änderungen
 

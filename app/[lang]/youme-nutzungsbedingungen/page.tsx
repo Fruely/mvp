@@ -6,8 +6,8 @@ import { youmeDatenschutzBlocks } from "@/lib/legal/youmeDatenschutzBlocks.mjs";
 import { SITE_DOMAIN } from "@/lib/seo/siteMetadata";
 
 export const metadata: Metadata = {
-  title: "Nutzungsbedingungen YouMe",
-  description: "Nutzungsbedingungen der mobilen Apps YouMe auf Android und iOS.",
+  title: "Nutzungsbedingungen der Freuly App",
+  description: "Nutzungsbedingungen der Freuly App auf Android und iOS.",
   alternates: { canonical: `${SITE_DOMAIN}/de/youme-nutzungsbedingungen` },
 };
 

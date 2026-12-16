@@ -28,6 +28,7 @@ assert.deepEqual(
 );
 assert.match(markdown, /Fassung: 1\.0 · Stand: 10\. Dezember 2026/);
 assert.doesNotMatch(markdown, /\{[^}]*\}/);
-assert.match(markdown, /YouMe ist kein Notrufdienst\./);
+assert.doesNotMatch(markdown, /YouMe/i);
+assert.match(markdown, /Die Freuly App ist kein Notrufdienst\./);
 assert.match(markdown, /Gewerbe Sheshenia-Freuly/);
 console.log("youme nutzungsbedingungen text check ok");
