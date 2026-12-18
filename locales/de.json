@@ -1869,9 +1869,9 @@
       "network": "Je mehr wir sind, desto mehr Möglichkeiten hat jeder.",
       "appStore": "App Store",
       "how": "So funktioniert Freuly",
-      "qrAlt": "Freuly im App Store laden",
-      "qrCaption": "Im App Store öffnen",
-      "play": "Google Play — bald"
+      "qrAlt": "Freuly für iOS oder Android laden",
+      "qrCaption": "Zum Laden scannen",
+      "play": "Google Play"
     },
     "diagram": {
       "label": "Freuly-KI vergleicht nach dem Sinn",
@@ -1972,10 +1972,10 @@
       "catalog": "Zum Spezialistenkatalog ↓",
       "appStore": "App Store",
       "how": "So funktioniert Freuly",
-      "qrAlt": "Freuly im App Store laden",
-      "qrCaption": "Im App Store öffnen",
+      "qrAlt": "Freuly für iOS oder Android laden",
+      "qrCaption": "Zum Laden scannen",
       "qrScan": "Zum Laden scannen",
-      "play": "Google Play — bald"
+      "play": "Google Play"
     }
   }
 }

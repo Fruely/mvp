@@ -2,7 +2,7 @@ import type { Dictionary, Lang } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 import { publicPageContainerClass } from "@/components/public/publicStyles";
 import MatchDiagram from "@/components/mobile-app/MatchDiagram";
-import { AppStoreLink, HowLink } from "@/components/mobile-app/StoreActions";
+import { AppStoreLink, DownloadQr, GooglePlayLink, HowLink } from "@/components/mobile-app/StoreActions";
 
 export default function MobileAppPromo({ lang, dict }: { lang: Lang; dict: Dictionary }) {
   return (
@@ -34,29 +34,16 @@ export default function MobileAppPromo({ lang, dict }: { lang: Lang; dict: Dicti
             <div className="flex flex-col items-start gap-1 xl:flex-row xl:gap-2">
               <AppStoreLink size="home" label={t(dict, "mobileApp.home.appStore")} />
               <HowLink size="home" href={`/${lang}/app`} label={t(dict, "mobileApp.home.how")} />
-              <p className="flex items-center gap-[7px] text-[12px] font-medium leading-[17px] text-[#6b6b6b] xl:hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/mobile-app/icons/play.svg" alt="" className="size-4" />
-                <span>{t(dict, "mobileApp.home.play")}</span>
-              </p>
+              <div className="xl:hidden">
+                <GooglePlayLink compact label={t(dict, "mobileApp.home.play")} />
+              </div>
             </div>
             <div className="flex flex-col items-center gap-px xl:flex-row xl:items-center xl:gap-3">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/mobile-app/icons/qr-app-store.svg"
-                alt={t(dict, "mobileApp.home.qrAlt")}
-                width={74}
-                height={74}
-                className="size-[74px] shrink-0"
-              />
+              <DownloadQr alt={t(dict, "mobileApp.home.qrAlt")} />
               <p className="text-[11px] font-semibold leading-[15px] text-[#1e1e1e] xl:hidden">{t(dict, "mobileApp.home.qrScan")}</p>
               <div className="hidden flex-col gap-[3px] xl:flex">
                 <p className="text-[13px] font-semibold leading-[19px] text-[#1e1e1e]">{t(dict, "mobileApp.home.qrCaption")}</p>
-                <p className="flex items-center gap-[7px] text-[14px] font-medium leading-5 text-[#6b6b6b]">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src="/mobile-app/icons/play.svg" alt="" className="size-4" />
-                  <span>{t(dict, "mobileApp.home.play")}</span>
-                </p>
+                <GooglePlayLink label={t(dict, "mobileApp.home.play")} />
               </div>
             </div>
           </div>
