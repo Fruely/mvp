@@ -1814,9 +1814,9 @@
       "network": "Що більше нас, то більше можливостей у кожного.",
       "appStore": "App Store",
       "how": "Як працює Freuly",
-      "qrAlt": "Завантажити Freuly в App Store",
-      "qrCaption": "Відкрити в App Store",
-      "play": "Google Play — незабаром"
+      "qrAlt": "Завантажити Freuly для iOS або Android",
+      "qrCaption": "Скануйте, щоб завантажити",
+      "play": "Google Play"
     },
     "diagram": {
       "label": "ШІ Freuly добирає за змістом",
@@ -1917,10 +1917,10 @@
       "catalog": "Перейти до каталогу спеціалістів ↓",
       "appStore": "App Store",
       "how": "Як працює Freuly",
-      "qrAlt": "Завантажити Freuly в App Store",
-      "qrCaption": "Відкрити в App Store",
+      "qrAlt": "Завантажити Freuly для iOS або Android",
+      "qrCaption": "Скануйте, щоб завантажити",
       "qrScan": "Скануйте, щоб завантажити",
-      "play": "Google Play — незабаром"
+      "play": "Google Play"
     }
   }
 }

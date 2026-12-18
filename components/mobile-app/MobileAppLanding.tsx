@@ -2,7 +2,7 @@ import type { Dictionary } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 import { publicPageContainerClass } from "@/components/public/publicStyles";
 import MatchDiagram from "@/components/mobile-app/MatchDiagram";
-import { AppStoreLink, HowLink, InstallRow } from "@/components/mobile-app/StoreActions";
+import { AppStoreLink, DownloadQr, GooglePlayLink, HowLink, InstallRow } from "@/components/mobile-app/StoreActions";
 
 function Glyph({ src, className }: { src: string; className: string }) {
   return (
@@ -242,14 +242,10 @@ export default function MobileAppLanding({ dict }: { dict: Dictionary }) {
               <p className="mt-[11px] text-[17px] leading-[25px] text-[#6b6b6b]">{t(dict, "mobileApp.closing.body")}</p>
             </div>
             <div className="flex items-center gap-4">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/mobile-app/icons/qr-app-store.svg" alt={t(dict, "mobileApp.promo.qrAlt")} width={74} height={74} className="size-[74px] shrink-0" />
+              <DownloadQr alt={t(dict, "mobileApp.promo.qrAlt")} />
               <div className="flex flex-col items-start gap-2">
                 <AppStoreLink label={t(dict, "mobileApp.promo.appStore")} />
-                <p className="flex items-center gap-[7px] text-[14px] font-medium leading-5 text-[#6b6b6b]">
-                  <Glyph src="/mobile-app/icons/play.svg" className="size-4" />
-                  {t(dict, "mobileApp.promo.play")}
-                </p>
+                <GooglePlayLink label={t(dict, "mobileApp.promo.play")} />
               </div>
             </div>
           </div>

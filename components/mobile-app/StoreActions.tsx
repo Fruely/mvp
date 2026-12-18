@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FREULY_APP_STORE_URL } from "@/lib/mobileApp";
+import { FREULY_APP_STORE_URL, FREULY_DOWNLOAD_URL, FREULY_GOOGLE_PLAY_URL } from "@/lib/mobileApp";
 
 function Glyph({ src, className }: { src: string; className: string }) {
   return (
@@ -50,17 +50,31 @@ export function HowLink({
   );
 }
 
+export function DownloadQr({ alt }: { alt: string }) {
+  return (
+    <a href={FREULY_DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#107b80]">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/mobile-app/icons/qr-universal.svg" alt={alt} width={74} height={74} className="size-[74px]" />
+    </a>
+  );
+}
+
+export function GooglePlayLink({ label, compact = false }: { label: string; compact?: boolean }) {
+  return (
+    <a href={FREULY_GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer" className={`flex items-center gap-[7px] font-medium text-[#6b6b6b] hover:text-[#107b80] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#107b80] ${compact ? "text-[12px] leading-[17px]" : "text-[14px] leading-5"}`}>
+      <Glyph src="/mobile-app/icons/play.svg" className="size-4" />
+      <span>{label}</span>
+    </a>
+  );
+}
+
 export function InstallRow({ alt, caption, play }: { alt: string; caption: string; play: string }) {
   return (
     <div className="flex items-center gap-[9px] lg:gap-3">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/mobile-app/icons/qr-app-store.svg" alt={alt} width={74} height={74} className="size-[74px] shrink-0" />
+      <DownloadQr alt={alt} />
       <div className="flex flex-col gap-0.5 lg:gap-[3px]">
         <p className="text-[12px] font-semibold leading-[17px] text-[#1e1e1e] lg:text-[13px] lg:leading-[19px]">{caption}</p>
-        <p className="flex items-center gap-[7px] text-[14px] font-medium leading-5 text-[#6b6b6b]">
-          <Glyph src="/mobile-app/icons/play.svg" className="size-4" />
-          <span>{play}</span>
-        </p>
+        <GooglePlayLink label={play} />
       </div>
     </div>
   );
